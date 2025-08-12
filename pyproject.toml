@@ -1,0 +1,20 @@
+[project]
+name = "vector-processing-pipeline"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "chromadb>=1.0.16",
+    "fitz>=0.0.1.dev2",
+    "google-api-python-client>=2.178.0",
+    "google-auth>=2.40.3",
+    "google-auth-httplib2>=0.2.0",
+    "google-auth-oauthlib>=1.2.2",
+    "pillow>=11.3.0",
+    "prefect>=3.4.12",
+    "pymupdf>=1.26.3",
+    "pytesseract>=0.3.13",
+    "sentence-transformers>=5.1.0",
+    "schedule>=1.2.0",
+]
